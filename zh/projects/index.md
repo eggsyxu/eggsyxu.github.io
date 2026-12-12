@@ -4,18 +4,18 @@ locale: zh-CN
 lang: zh
 translation_en: /projects/
 translation_zh: /zh/projects/
-title: "��Ŀ����"
+title: "项目经历"
 permalink: /zh/projects/
 ---
 
-### 8 ���ɶ��� 12 ���ɶ���������˵Ŀ�������������
-**GitHub:** [�鿴��Ŀ](https://github.com/eggsyxu/Pangolin_SCU/tree/master)
+### 8 自由度与 12 自由度四足机器人的开发与自主导航
+**GitHub:** [查看项目](https://github.com/eggsyxu/Pangolin_SCU/tree/master)
 
-������� RealSense �� YOLO ��ͼ��ʶ��Ŀ���⿪�������ںϼ����״�����Բ�����Ԫ��IMU�����ݽ��н�ͼ����� 12 ���ɶ�����������Ȳ��������������棬ͨ���Ż���̬���������˵��ȶ������˶�������
+负责基于 RealSense 与 YOLO 的图像识别及目标检测开发，并融合激光雷达与惯性测量单元（IMU）数据进行建图。完成 12 自由度四足机器人腿部机构的设计与仿真，通过优化步态提升机器人的稳定性与运动能力。
 
-**��ʾ��Ƶ**  
+**演示视频**  
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/Mub_i6BhtVU" title="8 ���ɶ��� 12 ���ɶ���������˵Ŀ���������������ʾ��Ƶ" frameborder="0"
+  <iframe src="https://www.youtube.com/embed/Mub_i6BhtVU" title="8 自由度与 12 自由度四足机器人的开发与自主导航演示视频" frameborder="0"
           allowfullscreen
           style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
   </iframe>
@@ -24,12 +24,12 @@ permalink: /zh/projects/
 
 ---
 
-### ����ǿ��ѧϰ��������������Զ���ʻ
-�������ǿ��ѧϰ�����������磨SNN�����Զ���ʻ�����㷨��Ϊ Jetson Orin NX ��ƶ��Ƶ���������� USB ͨ�ż������������״������ͷ����������������ɳ�̻�������֤���� SNN �ľ��߷�����
+### 基于强化学习与脉冲神经网络的自动驾驶
+开发结合强化学习与脉冲神经网络（SNN）的自动驾驶决策算法。为 Jetson Orin NX 设计定制电机控制器与 USB 通信集线器，接入雷达和摄像头传感器，并在缩比沙盘环境中验证基于 SNN 的决策方法。
 
-**��ʾ��Ƶ**  
+**演示视频**  
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/3IOFvaw55YE" title="����ǿ��ѧϰ��������������Զ���ʻ��ʾ��Ƶ" frameborder="0"
+  <iframe src="https://www.youtube.com/embed/3IOFvaw55YE" title="基于强化学习与脉冲神经网络的自动驾驶演示视频" frameborder="0"
           allowfullscreen
           style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
   </iframe>
@@ -38,14 +38,14 @@ permalink: /zh/projects/
 
 ---
 
-### �����Ӿ������ԡ�����ģ�͵Ļ�е�ۻ�ľ�ѵ�
-̽���Ӿ������ԡ�������VLA��ģ������������˲����е�Ӧ�á���ʾ�У���е������ץȡ���ѵ���ɫ��ľ��չʾ��ν���Ӿ��۲�������ָ�����������ץȡ�ͷ�������
+### 基于视觉—语言—动作模型的机械臂积木堆叠
+探索视觉—语言—动作（VLA）模型在桌面机器人操作中的应用。演示中，机械臂依次抓取并堆叠彩色积木，展示如何结合视觉观测与语言指令完成连续的抓取和放置任务。
 
-**��ʾ��Ƶ**
+**演示视频**
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
   <iframe src="https://www.youtube.com/embed/kJT-8Vv3yDk"
-          title="�����Ӿ������ԡ�����ģ�͵Ļ�е�ۻ�ľ�ѵ���ʾ��Ƶ"
+          title="基于视觉—语言—动作模型的机械臂积木堆叠演示视频"
           frameborder="0"
           allowfullscreen
           style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
@@ -54,14 +54,14 @@ permalink: /zh/projects/
 
 ---
 
-### ���ڽӴ�Լ���켣�Ż���ƽ��˫������˷�����ģ��Ԥ�����
-**��Ŀ����**: [PDF](/assets/pdfs/Guangxuan_Xu_ROB599_2_final_report.pdf) | **GitHub:** [�鿴��Ŀ](https://github.com/eggsyxu/ROB_599_2)
+### 基于接触约束轨迹优化的平面双足机器人非线性模型预测控制
+**项目报告**: [PDF](/assets/pdfs/Guangxuan_Xu_ROB599_2_final_report.pdf) | **GitHub:** [查看项目](https://github.com/eggsyxu/ROB_599_2)
 
-Ϊ������˫������˿���������ģ��Ԥ����ƣ�MPC����ܣ���ϽӴ�Լ���켣�Ż������������¶ס����ߺ���Ծ������
+为五连杆双足机器人开发非线性模型预测控制（MPC）框架，结合接触约束轨迹优化方法，生成下蹲、行走和跳跃动作。
 
-**��ʾ��Ƶ**  
+**演示视频**  
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/9Hoex0NkXvE?si=bdb9-59gwMpwxpMX" title="���ڽӴ�Լ���켣�Ż���ƽ��˫������˷�����ģ��Ԥ�������ʾ��Ƶ" frameborder="0"
+  <iframe src="https://www.youtube.com/embed/9Hoex0NkXvE?si=bdb9-59gwMpwxpMX" title="基于接触约束轨迹优化的平面双足机器人非线性模型预测控制演示视频" frameborder="0"
           allowfullscreen
           style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
   </iframe>
@@ -69,14 +69,14 @@ permalink: /zh/projects/
 
 ---
 
-### ���ڿ������˲��������˲��� PR2 �����˶�λ
-**��Ŀ����**: [PDF](/assets/pdfs/Robot_Localization_for_PR2_Using_Kalman_Filter_and_Particle_Filter.pdf) | **GitHub:** [�鿴��Ŀ](https://github.com/eggsyxu/ROB_422)
+### 基于卡尔曼滤波与粒子滤波的 PR2 机器人定位
+**项目报告**: [PDF](/assets/pdfs/Robot_Localization_for_PR2_Using_Kalman_Filter_and_Particle_Filter.pdf) | **GitHub:** [查看项目](https://github.com/eggsyxu/ROB_422)
 
-�о� PR2 ���������ϰ��ﻷ���еĶ�λ���⡣�� PyBullet ��ʵ��λ�ô����������ɴ�������λ�ù۲⣬����Ԥ��ĸ��ӵ���·�����ֱ�ʹ�ÿ������˲��������˲����߹��ƻ�����λ�ˡ�
+研究 PR2 机器人在障碍物环境中的定位问题。在 PyBullet 中实现位置传感器，生成带噪声的位置观测，并沿预设的复杂导航路径，分别使用卡尔曼滤波与粒子滤波在线估计机器人位姿。
 
-**��ʾ��Ƶ**  
+**演示视频**  
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/6-SGbZfGWPM?si=MTVIWkc7AJmYrvgs" title="���ڿ������˲��������˲��� PR2 �����˶�λ��ʾ��Ƶ" frameborder="0"
+  <iframe src="https://www.youtube.com/embed/6-SGbZfGWPM?si=MTVIWkc7AJmYrvgs" title="基于卡尔曼滤波与粒子滤波的 PR2 机器人定位演示视频" frameborder="0"
           allowfullscreen
           style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
   </iframe>
@@ -84,14 +84,14 @@ permalink: /zh/projects/
 
 ---
 
-### ����ץȡ����ļ����źſ��ƻ�е��
-**GitHub:** [�鿴��Ŀ](https://github.com/eggsyxu/EMG_Signal_Control_Robotics_Arm)
+### 面向抓取任务的肌电信号控制机械臂
+**GitHub:** [查看项目](https://github.com/eggsyxu/EMG_Signal_Control_Robotics_Arm)
 
-��ƻ��������ֲ����磨EMG���źŵ������ɶȻ�е�ۿ���ϵͳ���������ƷŴ����ͨ�˲���·��ͨ�����ڹ�����źŷ���ʶ���⼤��ģʽ��������ӳ��Ϊǰ�󡢺����ƶ���ץȡָ���������˶�ѧʵ��ĩ��ִ������ʵʱ��ȷ���ơ�
+设计基于人体手部肌电（EMG）信号的四自由度机械臂控制系统。开发定制放大与带通滤波电路，通过基于规则的信号分类识别肌肉激活模式，并将其映射为前后、横向移动及抓取指令。结合正向运动学实现末端执行器的实时精确控制。
 
-**��ʾ��Ƶ**  
+**演示视频**  
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/ASXWjdyEQyk?si=_5n6_MFQx-LjDzIV" title="����ץȡ����ļ����źſ��ƻ�е����ʾ��Ƶ" frameborder="0"
+  <iframe src="https://www.youtube.com/embed/ASXWjdyEQyk?si=_5n6_MFQx-LjDzIV" title="面向抓取任务的肌电信号控制机械臂演示视频" frameborder="0"
           allowfullscreen
           style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
   </iframe>
@@ -100,14 +100,14 @@ permalink: /zh/projects/
 ---
 
 
-### �����¶���ѹ����֪����������˼�צ
-**GitHub:** [�鿴��Ŀ](https://github.com/eggsyxu/Soft_Gripper_with_Flexible_Thermal_and_Pressure_Sensor)
+### 集成温度与压力感知的软体机器人夹爪
+**GitHub:** [查看项目](https://github.com/eggsyxu/Soft_Gripper_with_Flexible_Thermal_and_Pressure_Sensor)
 
-ʹ�� 3D ��ӡģ��������������˼�צ��������¶���ѹ������������ ANSYS �п�չ���棬���� STM32 �����ջ����Ƶ�·��ʵ�־�ȷ�������ȶ������ݲɼ���
+使用 3D 打印模具制作软体机器人夹爪，并设计温度与压力传感器。在 ANSYS 中开展仿真，基于 STM32 开发闭环控制电路，实现精确操作与稳定的数据采集。
 
-**��ʾ��Ƶ**  
+**演示视频**  
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/z0tOPf2_Jnw " title="�����¶���ѹ����֪����������˼�צ��ʾ��Ƶ" frameborder="0"
+  <iframe src="https://www.youtube.com/embed/z0tOPf2_Jnw " title="集成温度与压力感知的软体机器人夹爪演示视频" frameborder="0"
           allowfullscreen
           style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
   </iframe>
@@ -115,17 +115,17 @@ permalink: /zh/projects/
 
 ---
 
-### �����Ӿ��Ķ˵������˻�����Ŀ�����
-**��Ŀ���棺** [PDF]({{ '/assets/pdfs/End_to_End_Autonomous_Drone_Target_Tracking_using_Vision.pdf' | relative_url }})
+### 基于视觉的端到端无人机自主目标跟踪
+**项目报告：** [PDF]({{ '/assets/pdfs/End_to_End_Autonomous_Drone_Target_Tracking_using_Vision.pdf' | relative_url }})
 
-���������Ӿ������˻���������ʹ�� Soft Actor-Critic��SAC���㷨�������� RGB ͼ��ֱ��ӳ��Ϊ�ٶ�ָ��� AirSim ��ѵ�����ԣ�ͨ�� RViz ���ӻ����ٹ��̣����ڷ����롰8�����ι켣���������ܡ����潫�ÿ��������� YOLOv5 Ŀ���⡢SORT ���ټ� PD ������ɵĻ��߷������бȽϡ�
+开发基于视觉的无人机控制器，使用 Soft Actor-Critic（SAC）算法，将机载 RGB 图像直接映射为速度指令。在 AirSim 中训练策略，通过 RViz 可视化跟踪过程，并在方形与“8”字形轨迹上评估性能。报告将该控制器与由 YOLOv5 目标检测、SORT 跟踪及 PD 控制组成的基线方法进行比较。
 
 ---
 
-### ���� Anti-Trot ��̬������������
-**GitHub:** [�鿴��Ŀ](https://github.com/eggsyxu/Rope_Climbing_Robot)
+### 采用 Anti-Trot 步态的爬绳机器人
+**GitHub:** [查看项目](https://github.com/eggsyxu/Rope_Climbing_Robot)
 
-ʹ�� SolidWorks �� ANSYS ��ƺͷ������������ˣ��Ż���е�ṹ��������̬�ȶ��ԣ�����չӦ��������������ͬ�غ������µ����пɿ��ԡ�
+使用 SolidWorks 与 ANSYS 设计和仿真爬绳机器人，优化机械结构以提升步态稳定性，并开展应力分析，评估不同载荷条件下的运行可靠性。
 
 
 

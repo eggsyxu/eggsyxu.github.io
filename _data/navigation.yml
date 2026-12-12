@@ -16,7 +16,7 @@ main:
       url: "/gallery/"
 
 zh:
-  - title: "��Ŀ����"
+  - title: "项目经历"
     url: "/zh/projects/"
-  - title: "�������"
+  - title: "生活相册"
     url: "/zh/gallery/"

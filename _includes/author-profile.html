@@ -17,7 +17,7 @@
     </h3>
     {% if author.bio %}
       <div class="author__bio p-note" itemprop="description">
-        {% if page.lang == "zh" %}�������о��� �� ����������{% else %}{{ author.bio | markdownify }}{% endif %}
+        {% if page.lang == "zh" %}机器人研究者 · 赛车爱好者{% else %}{{ author.bio | markdownify }}{% endif %}
       </div>
     {% endif %}
   </div>
@@ -27,7 +27,7 @@
     <ul class="author__urls social-icons">
       {% if author.location %}
         <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
-          <i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i> <span itemprop="name" class="p-locality">{% if page.lang == "zh" %}������Ъ���ݰ��ȱ�{% else %}{{ author.location }}{% endif %}</span>
+          <i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i> <span itemprop="name" class="p-locality">{% if page.lang == "zh" %}美国密歇根州安娜堡{% else %}{{ author.location }}{% endif %}</span>
         </li>
       {% endif %}
 

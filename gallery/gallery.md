@@ -34,7 +34,7 @@ permalink: /gallery/
   border-radius: 8px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
-  object-fit: contain; /* ����ԭʼ���������ü� */
+  object-fit: contain; /* 保留原始比例，不裁剪 */
 }
 
 .gallery img:hover {
