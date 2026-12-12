@@ -12,6 +12,14 @@ permalink: /projects/
 
 This ongoing project draws on Kai0’s training and deployment framework to explore bimanual cloth folding with the π0.5 vision–language–action model. The experimental workflow spans multi-view visual observations, bimanual teleoperation, demonstration collection, data processing, policy fine-tuning, and deployment on physical hardware. I am exploring iterative training with human corrections through DAgger to reduce error accumulation and improve recovery from failures in long-horizon manipulation. Hardware setup and reproduction of the approach are currently underway. Planned evaluation metrics include task success rate, completion time, and the number of human interventions.
 
+**Demo Video**  
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+  <iframe src="https://www.youtube.com/embed/Mub_i6BhtVU" title="8-DOF and 12-DOF quadruped robot development and autonomous navigation demo" frameborder="0"
+          allowfullscreen
+          style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+  </iframe>
+</div>
+
 ---
 
 ### Hardware Development and Autonomous Navigation of 8-DOF and 12-DOF Quadruped Robots
