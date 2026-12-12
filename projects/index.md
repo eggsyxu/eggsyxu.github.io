@@ -8,6 +8,12 @@ title: "Projects"
 permalink: /projects/
 ---
 
+### Long-Horizon Bimanual Cloth Folding Based on Kai0
+
+This ongoing project draws on Kai0’s training and deployment framework to explore bimanual cloth folding with the π0.5 vision–language–action model. The experimental workflow spans multi-view visual observations, bimanual teleoperation, demonstration collection, data processing, policy fine-tuning, and deployment on physical hardware. I am exploring iterative training with human corrections through DAgger to reduce error accumulation and improve recovery from failures in long-horizon manipulation. Hardware setup and reproduction of the approach are currently underway. Planned evaluation metrics include task success rate, completion time, and the number of human interventions.
+
+---
+
 ### Hardware Development and Autonomous Navigation of 8-DOF and 12-DOF Quadruped Robots
 **GitHub:** [View Project](https://github.com/eggsyxu/Pangolin_SCU/tree/master)
 
@@ -26,7 +32,7 @@ I developed YOLO-based image recognition and object detection, and fused lidar a
 ---
 
 ### Reinforcement Learning & SNN for Autonomous Driving
-I developed autonomous driving decision-making algorithms combining reinforcement learning and spiking neural networks (SNNs), and validated the SNN-based approach in a scaled-down sandbox environment. The method reduced inference time by 85% and memory usage by 99%.
+I developed autonomous driving decision-making algorithms combining reinforcement learning and spiking neural networks (SNNs), and validated the SNN-based approach in a scaled-down sandbox environment. The method reduced inference time by 85% and memory usage by 99%. Some details are omitted because the work includes unpublished data.
 
 **Demo Video**  
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
@@ -40,14 +46,16 @@ I developed autonomous driving decision-making algorithms combining reinforcemen
 
 ---
 
-### Vision–Language–Action for Robotic Block Stacking
-I fine-tuned the π0.5 vision–language–action (VLA) model to enable a robotic arm to pick up and stack colored blocks sequentially. The approach placed third in a competition evaluated on speed and accuracy.
+### HIL-SERL-Based Robotic Color-Block Stacking and Deployment
+**GitLab:** [View Project](https://gitlab.eecs.umich.edu/rob-550-am-tm-6/armlab_f25)
+
+Following the HIL-SERL training paradigm, I collected a small set of human demonstrations to improve an online reinforcement learning policy for robotic color-block stacking. The system achieved a 97% success rate on physical hardware and a rate of 15 grasps per minute, earning first place in the ROB550 course’s grasping competition.
 
 **Demo Video**
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
   <iframe src="https://www.youtube.com/embed/kJT-8Vv3yDk"
-          title="VLA robotic block stacking demo"
+          title="HIL-SERL robotic color-block stacking demo"
           frameborder="0"
           allowfullscreen
           style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
@@ -108,7 +116,7 @@ I investigated localization for a PR2 robot navigating an environment with obsta
 ### Soft Robotics Gripper with Rich Sensing
 **GitHub:** [View Project](https://github.com/eggsyxu/Soft_Gripper_with_Flexible_Thermal_and_Pressure_Sensor)
 
-I built a soft robotic gripper using 3D-printed molds and designed temperature and pressure sensors. I conducted simulations in ANSYS and developed an STM32-based closed-loop control circuit to enable precise manipulation and reliable data collection.
+I built a soft robotic gripper using 3D-printed molds and designed temperature and pressure sensors. I conducted simulations in ANSYS and developed an STM32-based closed-loop control circuit to enable precise manipulation and reliable data collection. Some details are omitted because the work includes unpublished data.
 
 **Demo Video**  
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">

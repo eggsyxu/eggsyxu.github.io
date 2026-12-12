@@ -8,6 +8,12 @@ title: "项目经历"
 permalink: /zh/projects/
 ---
 
+### 基于 Kai0 的双臂机器人长程布料折叠
+
+本项目参考 Kai0 的训练与部署框架，探索基于 π0.5 视觉—语言—动作模型的双臂协作布料折叠。围绕多视角视觉观测、双臂遥操作与示范数据采集，搭建从数据处理、策略微调到真机部署的实验流程，并研究通过 DAgger 人类纠偏数据迭代改善长程操作中的误差累积与失败恢复能力。目前正在进行硬件配置与复现开发，后续将通过任务成功率、完成时间及人工干预次数评估策略表现。
+
+---
+
 ### 8 自由度与 12 自由度四足机器人的硬件开发与自主导航
 **GitHub:** [查看项目](https://github.com/eggsyxu/Pangolin_SCU/tree/master)
 
@@ -25,7 +31,7 @@ permalink: /zh/projects/
 ---
 
 ### 基于强化学习与脉冲神经网络的自动驾驶
-我开发了结合强化学习与脉冲神经网络（SNN）的自动驾驶决策算法，并在缩比沙盘环境中验证基于 SNN 的决策方法，该方法降低了85%的推理时间和99%的内存空间。
+我开发了结合强化学习与脉冲神经网络（SNN）的自动驾驶决策算法，并在缩比沙盘环境中验证基于 SNN 的决策方法，该方法降低了85%的推理时间和99%的内存空间。（涉及到未发表数据，故不展示完全）
 
 **演示视频**  
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
@@ -38,14 +44,15 @@ permalink: /zh/projects/
 
 ---
 
-### 基于视觉—语言—动作模型的机械臂积木堆叠
-我微调了PI0.5的VLA模型让机械臂依次抓取并堆叠彩色积木，这一套算法的速度和准确度获得了比赛第三名。
+### 基于 HIL-SERL 的机械臂彩色积木堆叠任务和部署
+**GitLab:** [查看项目](https://gitlab.eecs.umich.edu/rob-550-am-tm-6/armlab_f25)
+我参考了HIL-SERL的训练范式，同时采集了少量人类演示数据优化在线强化学习的策略，这一套算法的真机成功率达到97%，速度控制在每分钟抓取15次，并且在抓取比赛上获得了ROB550课程的第一名。
 
 **演示视频**
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
   <iframe src="https://www.youtube.com/embed/kJT-8Vv3yDk"
-          title="基于视觉—语言—动作模型的机械臂积木堆叠演示视频"
+          title="基于 HIL-SERL 的机械臂彩色积木堆叠演示视频"
           frameborder="0"
           allowfullscreen
           style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
@@ -103,7 +110,7 @@ permalink: /zh/projects/
 ### 集成温度与压力感知的软体机器人夹爪
 **GitHub:** [查看项目](https://github.com/eggsyxu/Soft_Gripper_with_Flexible_Thermal_and_Pressure_Sensor)
 
-我使用 3D 打印模具制作软体机器人夹爪，并设计温度与压力传感器。在 ANSYS 中开展仿真，基于 STM32 开发闭环控制电路，实现精确操作与稳定的数据采集。
+我使用 3D 打印模具制作软体机器人夹爪，并设计温度与压力传感器。在 ANSYS 中开展仿真，基于 STM32 开发闭环控制电路，实现精确操作与稳定的数据采集。（涉及到未发表数据，故不展示完全）
 
 **演示视频**  
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
