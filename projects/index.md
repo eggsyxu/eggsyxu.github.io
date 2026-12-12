@@ -8,10 +8,10 @@ title: "Projects"
 permalink: /projects/
 ---
 
-### Development and Autonomous Navigation of 8-DOF and 12-DOF Quadruped Robots
+### Hardware Development and Autonomous Navigation of 8-DOF and 12-DOF Quadruped Robots
 **GitHub:** [View Project](https://github.com/eggsyxu/Pangolin_SCU/tree/master)
 
-Led image recognition and object detection development using RealSense and YOLO, with sensor fusion of lidar and IMU for mapping. Designed and simulated a 12-DOF quadruped robot’s leg mechanics to enhance stability and mobility through optimized gait patterns.
+I developed YOLO-based image recognition and object detection, and fused lidar and inertial measurement unit (IMU) data for mapping and navigation. I also designed the leg mechanisms and built the circuitry for a 12-DOF quadruped robot, optimizing its gait to improve stability and mobility. The project received a national first prize at ROBOCON.
 
 **Demo Video**  
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
@@ -25,9 +25,8 @@ Led image recognition and object detection development using RealSense and YOLO,
 
 ---
 
-### Reinforcement Learning & SNN for Autonomous Driving  
-
-Developed autonomous driving decision algorithms with reinforcement learning and Spiking Neural Networks (SNN). Designed a custom motor controller and USB communication hub for Jetson Orin NX, interfacing with radar and camera sensors. Successfully validated the SNN-based decision-making in scaled-down sandbox environments.
+### Reinforcement Learning & SNN for Autonomous Driving
+I developed autonomous driving decision-making algorithms combining reinforcement learning and spiking neural networks (SNNs), and validated the SNN-based approach in a scaled-down sandbox environment. The method reduced inference time by 85% and memory usage by 99%.
 
 **Demo Video**  
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
@@ -42,8 +41,7 @@ Developed autonomous driving decision algorithms with reinforcement learning and
 ---
 
 ### Vision–Language–Action for Robotic Block Stacking
-
-This project explores vision–language–action (VLA) control for tabletop manipulation. The demo shows a robotic arm picking up colored blocks and stacking them one at a time. The task illustrates how visual observations and language instructions can guide a sequence of grasps and placements.
+I fine-tuned the π0.5 vision–language–action (VLA) model to enable a robotic arm to pick up and stack colored blocks sequentially. The approach placed third in a competition evaluated on speed and accuracy.
 
 **Demo Video**
 
@@ -58,49 +56,10 @@ This project explores vision–language–action (VLA) control for tabletop mani
 
 ---
 
-### Nonlinear MPC for a Planar Biped using Contact-Constrained Trajectory Optimization  
-**Report**: [PDF](/assets/pdfs/Guangxuan_Xu_ROB599_2_final_report.pdf) | **GitHub:** [View Project](https://github.com/eggsyxu/ROB_599_2)
-
-Developed a nonlinear model pre-dictive
-control framework for a 5-link biped robot with a contact-constrained
-trajectory optimization method to generate squating,
-walking and jumping motion.
-
-**Demo Video**  
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/9Hoex0NkXvE?si=bdb9-59gwMpwxpMX"
-          frameborder="0"
-          allowfullscreen
-          style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
-  </iframe>
-</div>
-
----
-
-### Robot Localization for PR2 Using Kalman Filter and Particle Filter  
-**Report**: [PDF](/assets/pdfs/Robot_Localization_for_PR2_Using_Kalman_Filter_and_Particle_Filter.pdf) | **GitHub:** [View Project](https://github.com/eggsyxu/ROB_422)
-
-This project investigates the problem of robot localization for a PR2 robot navigating in an
-environment with obstacles. A simple location sensor is implemented in PyBullet to provide
-noisy observations of the robot’s true position. Given a predeffned and nontrivial navigation
-path, the robot’s pose is estimated online using two probabilistic state estimation methods: a
-Kalman fflter and a particle fflter.
-
-**Demo Video**  
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/6-SGbZfGWPM?si=MTVIWkc7AJmYrvgs"
-          frameborder="0"
-          allowfullscreen
-          style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
-  </iframe>
-</div>
-
----
-
-### EMG-Controlled Robotic Arm for Grasping Tasks  
+### EMG-Controlled Robotic Arm for Grasping Tasks
 **GitHub:** [View Project](https://github.com/eggsyxu/EMG_Signal_Control_Robotics_Arm)
 
-Designed a bio-interfacing control system for a 4-DOF robotic arm using EMG signals from the human hand. Developed custom amplification and band-pass filtering circuits, implemented rule-based signal classification to identify muscle activation patterns, and mapped them to robotic arm commands including forward, backward, lateral motion, and grasp. Applied forward kinematics to achieve precise real-time control of the end-effector.
+I designed a robotic arm control system driven by electromyography (EMG) signals from the human hand. I independently developed amplification and filtering circuits, used rule-based signal classification to identify muscle activation patterns, and mapped them to forward, backward, lateral, and grasping commands. I applied forward kinematics to achieve precise, real-time control of the end effector.
 
 **Demo Video**  
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
@@ -114,10 +73,42 @@ Designed a bio-interfacing control system for a 4-DOF robotic arm using EMG sign
 ---
 
 
-### Soft Robotics Gripper with Rich Sensing  
+### Nonlinear MPC for a Planar Biped using Contact-Constrained Trajectory Optimization
+**Report**: [PDF](/assets/pdfs/Guangxuan_Xu_ROB599_2_final_report.pdf) | **GitHub:** [View Project](https://github.com/eggsyxu/ROB_599_2)
+
+I developed a nonlinear model predictive control (MPC) framework for a five-link biped robot, using contact-constrained trajectory optimization to generate squatting, walking, and jumping motions.
+
+**Demo Video**  
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+  <iframe src="https://www.youtube.com/embed/9Hoex0NkXvE?si=bdb9-59gwMpwxpMX"
+          frameborder="0"
+          allowfullscreen
+          style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+  </iframe>
+</div>
+
+---
+
+### Robot Localization for PR2 Using Kalman Filter and Particle Filter
+**Report**: [PDF](/assets/pdfs/Robot_Localization_for_PR2_Using_Kalman_Filter_and_Particle_Filter.pdf) | **GitHub:** [View Project](https://github.com/eggsyxu/ROB_422)
+
+I investigated localization for a PR2 robot navigating an environment with obstacles. I implemented a position sensor in PyBullet to generate noisy position observations, then used Kalman and particle filters to estimate the robot’s pose online along a predefined, complex navigation path.
+
+**Demo Video**  
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+  <iframe src="https://www.youtube.com/embed/6-SGbZfGWPM?si=MTVIWkc7AJmYrvgs"
+          frameborder="0"
+          allowfullscreen
+          style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+  </iframe>
+</div>
+
+---
+
+### Soft Robotics Gripper with Rich Sensing
 **GitHub:** [View Project](https://github.com/eggsyxu/Soft_Gripper_with_Flexible_Thermal_and_Pressure_Sensor)
 
-Engineered a soft robotic gripper using 3D-printed molds and custom-designed thermal/pressure sensors. Performed simulations in ANSYS and developed a closed-loop control circuit with STM32 to ensure precise manipulation and robust data collection.
+I built a soft robotic gripper using 3D-printed molds and designed temperature and pressure sensors. I conducted simulations in ANSYS and developed an STM32-based closed-loop control circuit to enable precise manipulation and reliable data collection.
 
 **Demo Video**  
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
@@ -133,14 +124,14 @@ Engineered a soft robotic gripper using 3D-printed molds and custom-designed the
 ### End-to-End Autonomous Drone Target Tracking Using Vision
 **Report:** [PDF]({{ '/assets/pdfs/End_to_End_Autonomous_Drone_Target_Tracking_using_Vision.pdf' | relative_url }})
 
-Developed a vision-based drone controller that uses Soft Actor-Critic (SAC) to turn onboard RGB images into velocity commands. Trained the policy in AirSim, visualized tracking in RViz, and evaluated its performance on square and figure-eight trajectories. The report compares the learned controller with a baseline that combines YOLOv5 detection, SORT tracking, and PD control.
+I developed a vision-based drone controller using Soft Actor-Critic (SAC) to map onboard RGB images directly to velocity commands. I trained the policy in AirSim, visualized tracking in RViz, and evaluated performance on square and figure-eight trajectories. The report compares the controller with a baseline combining YOLOv5 detection, SORT tracking, and PD control.
 
 ---
 
-### Rope-Climbing Robot with Anti-Trot Gait  
+### Rope-Climbing Robot with Anti-Trot Gait
 **GitHub:** [View Project](https://github.com/eggsyxu/Rope_Climbing_Robot)
 
-Designed and simulated a rope-climbing robot in SolidWorks and ANSYS, optimizing mechanical structures for gait stability. Conducted stress analyses to ensure operational reliability under various load conditions.
+I designed and simulated a rope-climbing robot in SolidWorks and ANSYS, optimizing its mechanical structure for gait stability and conducting stress analyses to assess operational reliability under different loads.
 
 
 

@@ -13,13 +13,13 @@ permalink: /
 Robotics & Biomedical Engineering · University of Michigan
 {: .home-intro}
 
-I’m pursuing a dual master’s degree, with research focused on legged robots, biosignal-driven prosthetics, and vision–language–action (VLA) models for robotic manipulation.
+I’m pursuing a dual master’s degree, with research focused on legged robots, biosignal-driven prosthetics, and vision–language–action (VLA) models.
 
 I earned my bachelor’s degree in Measurement, Control, and Instrumentation at Sichuan University and was a visiting student at Westlake University, where I worked with Professor Mohamad Sawan.
 
-## Outside the Lab
+## Interests
 
-I enjoy racing, drifting, jet skiing, snowmobiling, badminton, photography, home theater audio, and playing piano and electric guitar.
+I enjoy racing, drifting, jet skiing, snowmobiling, badminton, tennis, photography, and playing piano and electric guitar.
 
 - Explore my [Projects]({{ '/projects/' | relative_url }})
 - See my [Gallery]({{ '/gallery/' | relative_url }})
