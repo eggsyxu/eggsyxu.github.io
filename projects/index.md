@@ -1,5 +1,9 @@
 ---
 layout: single
+locale: en-US
+lang: en
+translation_en: /projects/
+translation_zh: /zh/projects/
 title: "Projects"
 permalink: /projects/
 ---
@@ -7,7 +11,7 @@ permalink: /projects/
 ### Development and Autonomous Navigation of 8-DOF and 12-DOF Quadruped Robots
 **GitHub:** [View Project](https://github.com/eggsyxu/Pangolin_SCU/tree/master)
 
-Led image recognition and object detection development using RealSense and YOLO, with sensor fusion of lidar and IMU for mapping. Designed and simulated a 12-DOF quadruped robot’s leg mechanics to enhance stability and mobility through optimized gait patterns.
+Led image recognition and object detection development using RealSense and YOLO, with sensor fusion of lidar and IMU for mapping. Designed and simulated a 12-DOF quadruped robot��s leg mechanics to enhance stability and mobility through optimized gait patterns.
 
 **Demo Video**  
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
@@ -37,9 +41,9 @@ Developed autonomous driving decision algorithms with reinforcement learning and
 
 ---
 
-### Vision–Language–Action for Robotic Block Stacking
+### Vision�CLanguage�CAction for Robotic Block Stacking
 
-This project explores vision–language–action (VLA) control for tabletop manipulation. The demo shows a robotic arm picking up colored blocks and stacking them one at a time. The task illustrates how visual observations and language instructions can guide a sequence of grasps and placements.
+This project explores vision�Clanguage�Caction (VLA) control for tabletop manipulation. The demo shows a robotic arm picking up colored blocks and stacking them one at a time. The task illustrates how visual observations and language instructions can guide a sequence of grasps and placements.
 
 **Demo Video**
 
@@ -78,8 +82,8 @@ walking and jumping motion.
 
 This project investigates the problem of robot localization for a PR2 robot navigating in an
 environment with obstacles. A simple location sensor is implemented in PyBullet to provide
-noisy observations of the robot’s true position. Given a predeffned and nontrivial navigation
-path, the robot’s pose is estimated online using two probabilistic state estimation methods: a
+noisy observations of the robot��s true position. Given a predeffned and nontrivial navigation
+path, the robot��s pose is estimated online using two probabilistic state estimation methods: a
 Kalman fflter and a particle fflter.
 
 **Demo Video**  

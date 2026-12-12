@@ -21,3 +21,24 @@ search: false
     font-weight: 600;
   }
 }
+
+/* Keep language choices visible even when the mobile menu collapses. */
+.greedy-nav .language-switch {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 0.15rem;
+  margin-inline-start: 0.6rem;
+  padding: 0.15rem;
+  border: 1px solid #d5dadd;
+  border-radius: 0.4rem;
+  a {
+    margin: 0;
+    padding: 0.4rem 0.5rem;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    border-radius: 0.25rem;
+  }
+  a[aria-current="page"] { background: #315d64; color: #fff; }
+  a:focus-visible { outline: 2px solid #315d64; outline-offset: 3px; }
+}
+html[lang="zh-CN"] .page__content { line-height: 1.9; }

@@ -1,5 +1,9 @@
 ---
 layout: single
+locale: en-US
+lang: en
+translation_en: /gallery/
+translation_zh: /zh/gallery/
 title: "Gallery"
 permalink: /gallery/
 ---
@@ -30,7 +34,7 @@ permalink: /gallery/
   border-radius: 8px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
-  object-fit: contain; /* 保留原始比例，不裁剪 */
+  object-fit: contain; /* ����ԭʼ���������ü� */
 }
 
 .gallery img:hover {
