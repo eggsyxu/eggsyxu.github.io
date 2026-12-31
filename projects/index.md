@@ -2,6 +2,7 @@
 layout: single
 locale: en-US
 lang: en
+# Keep the English and Chinese pages in sync when editing content.
 translation_en: /projects/
 translation_zh: /zh/projects/
 title: "Projects"
@@ -10,7 +11,7 @@ permalink: /projects/
 
 ### Long-Horizon Bimanual Cloth Folding Based on Kai0
 
-Work in progress.
+My first project of 2027. I’m working on it now.
 
 ---
 

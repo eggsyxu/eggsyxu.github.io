@@ -2,6 +2,7 @@
 layout: single
 locale: zh-CN
 lang: zh
+# Keep the English and Chinese pages in sync when editing content.
 translation_en: /projects/
 translation_zh: /zh/projects/
 title: "项目经历"
@@ -10,15 +11,7 @@ permalink: /zh/projects/
 
 ### 基于 Kai0 的双臂机器人长程布料折叠
 
-本项目参考 Kai0 的训练与部署框架，探索基于 π0.5 视觉—语言—动作模型的双臂协作布料折叠。围绕多视角视觉观测、双臂遥操作与示范数据采集，搭建从数据处理、策略微调到真机部署的实验流程，并研究通过 DAgger 人类纠偏数据迭代改善长程操作中的误差累积与失败恢复能力。目前正在进行硬件配置与复现开发，后续将通过任务成功率、完成时间及人工干预次数评估策略表现。
-
-**演示视频**  
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/Mub_i6BhtVU" title="8 自由度与 12 自由度四足机器人的开发与自主导航演示视频" frameborder="0"
-          allowfullscreen
-          style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
-  </iframe>
-</div>
+2027 年的第一个项目，进行中。
 
 ---
 
